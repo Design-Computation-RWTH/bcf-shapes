@@ -51,7 +51,7 @@ Oliver Schulz, [Design Computation, RWTH Aachen University](https://dc.rwth-aach
 
 ## Cite as
 
-Schulz, O. (2026). _bcf-shapes: SHACL conformance profile for bcfOWL 1.0.0_ (Version 1.0.0) [Data set]. Zenodo.
+Schulz, O. (2026). _bcf-shapes: SHACL conformance profile for bcfOWL 1.0.0_ (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24621956
 
 The DOI is added after the first release is archived on Zenodo.
 
