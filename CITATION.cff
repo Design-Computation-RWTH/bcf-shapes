@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use these shapes, cite them with the metadata in this file."
+type: dataset
+title: "bcf-shapes: SHACL Conformance Profile for bcfOWL 1.0.0"
+abstract: >-
+  bcf-shapes is the SHACL conformance profile for bcfOWL 1.0.0. bcfOWL states
+  no cardinality restrictions, and under the open-world assumption OWL infers
+  instead of checking. The shapes check the BCF structure of a dataset under
+  the closed-world assumption: the cardinalities of Projects, Topics,
+  Viewpoints, and Comments, the membership of Topic values in the controlled
+  vocabularies of the project, and the consistency of users and Topics within
+  a project. The repository also contains the valid and invalid test data and
+  the tests.
+authors:
+  - family-names: Schulz
+    given-names: Oliver
+    affiliation: "Design Computation, RWTH Aachen University"
+    orcid: "https://orcid.org/0000-0002-4722-4621"
+version: 1.0.0
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/Design-Computation-RWTH/bcf-shapes"
+keywords:
+  - BCF
+  - BIM Collaboration Format
+  - bcfOWL
+  - SHACL
+  - SHACL-SPARQL
+  - closed-world assumption
+  - validation
+  - Linked Building Data
+references:
+  - type: generic
+    title: "bcfOWL: BCF Ontology"
+    version: 1.0.0
+    url: "https://w3id.org/bcfOWL"
+    repository-code: "https://github.com/Design-Computation-RWTH/bcfOWL"
+    authors:
+      - name: "Design Computation, RWTH Aachen University"

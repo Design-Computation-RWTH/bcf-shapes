@@ -48,3 +48,11 @@ The tests use a copy of the ontology in `tests/support/bcfOWL.ttl`.
 ## Author
 
 Oliver Schulz, [Design Computation, RWTH Aachen University](https://dc.rwth-aachen.de/)
+
+## Cite as
+
+Schulz, O. (2026). _bcf-shapes: SHACL conformance profile for bcfOWL 1.0.0_ (Version 1.0.0) [Data set]. Zenodo.
+
+The DOI is added after the first release is archived on Zenodo.
+
+[`CITATION.cff`](CITATION.cff) contains the same metadata in a machine-readable format.
